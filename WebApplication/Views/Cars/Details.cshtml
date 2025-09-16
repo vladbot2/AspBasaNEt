@@ -1,0 +1,17 @@
+﻿@model WebApplication.Models.Car
+
+<h2>Деталі автомобіля</h2>
+
+<ul>
+    <li><b>Модель:</b> @Model.Model</li>
+    <li><b>Колір:</b> @Model.Color</li>
+    <li><b>Рік:</b> @Model.Year</li>
+    <li><b>Тип кузова:</b> @Model.BodyType</li>
+</ul>
+
+<a asp-action="Index">Назад до списку</a>
+
+@if (!string.IsNullOrEmpty(Model.ImagePath))
+{
+    <img src="@Model.ImagePath" style="max-width:400px" />
+}
